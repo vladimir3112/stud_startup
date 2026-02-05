@@ -111,9 +111,18 @@ body {
     margin-top: 30px;
 }
 
+.sponsors a {
+    display: inline-block;
+    transition: transform 0.2s;
+}
+
+.sponsors a:hover {
+    transform: scale(1.05); /* Небольшое увеличение при наведении на логотип */
+}
+
 .sponsors img {
     max-height: 80px;
-    filter: grayscale(100%);
+    /* Убрали filter: grayscale(100%); чтобы логотип был цветным */
 }
 
 .footer {
